@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- XML TODO 5: the root LinearLayout has the id main,
+     is vertical, and is match_parent in width and
+     height. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <!-- XML TODO 6: FragmentContainerView for the
+         list (top half): id fragmentList,
+         android:name = your package + .ListFragment,
+         width match_parent, height 0dp, weight 1. -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragmentList"
+        android:name="com.example.labtest_simple_course_browser_s76229.ListFragment"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <!-- XML TODO 7: FragmentContainerView for the
+         details (bottom half): id fragmentDetail,
+         android:name = your package + .DetailFragment,
+         width match_parent, height 0dp, weight 1. -->
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/fragmentDetail"
+        android:name="com.example.labtest_simple_course_browser_s76229.DetailFragment"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+</LinearLayout>

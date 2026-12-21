@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">LabTest_Simple_Course_Browser_S76229</string>
+    <!--XML TODO 1: add three strings:
+    select_course = Select a course
+    clear = Clear
+    credit_hours = %1$d credit hours -->
+    <string name="select_course">Select a course</string>
+    <string name="clear">Clear</string>
+    <string name="credit_hours">%1$d credit hours</string>
+</resources>
